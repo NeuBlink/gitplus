@@ -56,6 +56,21 @@ npx @neublink/gitplus ship
 
 For parallel agents, each agent should start its own GitPlus run, claim the files it owns, checkpoint before handoff, and use `gitplus ship` instead of raw `git commit` and `git push`.
 
+## MCP Client Configuration
+
+Add GitPlus to any stdio MCP client (Claude Desktop, Cursor, VS Code, Windsurf, or Claude Code):
+
+```json
+{
+  "mcpServers": {
+    "gitplus": {
+      "command": "npx",
+      "args": ["-y", "@neublink/gitplus", "--mcp"]
+    }
+  }
+}
+```
+
 ### Install as MCP Server for Claude Code
 
 Install GitPlus as an MCP server in Claude Code:
