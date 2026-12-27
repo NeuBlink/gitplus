@@ -1,5 +1,6 @@
 {
   "name": "@neublink/gitplus",
+  "mcpName": "com.neublink/gitplus",
   "version": "1.4.0",
   "description": "Git workflow automation for coding agents and MCP clients",
   "main": "dist/index.js",
@@ -34,6 +35,7 @@
   },
   "keywords": [
     "mcp",
+    "model-context-protocol",
     "claude",
     "codex",
     "gemini",

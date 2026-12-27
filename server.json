@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.neublink/gitplus",
+  "title": "GitPlus MCP",
+  "description": "Scoped 3-tool TypeScript stdio MCP server for Git with allowlisted spawn() and worktree isolation.",
+  "version": "1.4.0",
+  "websiteUrl": "https://github.com/NeuBlink/gitplus",
+  "repository": {
+    "url": "https://github.com/NeuBlink/gitplus",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@neublink/gitplus",
+      "version": "1.4.0",
+      "runtimeHint": "npx",
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "--mcp",
+          "description": "Start GitPlus in Model Context Protocol stdio server mode."
+        }
+      ],
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
