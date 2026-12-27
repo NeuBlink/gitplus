@@ -1,6 +1,6 @@
 # GitPlus - Git Workflows for Coding Agents
 
-[![CI](https://github.com/neublink/gitplus/workflows/CI/badge.svg)](https://github.com/neublink/gitplus/actions)
+[![CI](https://github.com/NeuBlink/gitplus/actions/workflows/ci.yml/badge.svg)](https://github.com/NeuBlink/gitplus/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen)](https://nodejs.org/)
 
@@ -383,11 +383,9 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## Support
 
-- 📖 [Documentation](https://github.com/neublink/gitplus/wiki)
-- 🐛 [Issue Tracker](https://github.com/neublink/gitplus/issues)
-- 💬 [Discussions](https://github.com/neublink/gitplus/discussions)
+- 📖 [CLI Documentation](CLI.md) & [Release Runbook](docs/release-runbook.md)
+- 🐛 [Issues & Questions](https://github.com/NeuBlink/gitplus/issues)
 
 ---
 
-Made for coding agents that need safer git workflows
-<!-- Trigger merge decision re-analysis -->
+Maintained by [NeuBlink Solutions](https://neublink.com) — safer git workflows for coding agents.
