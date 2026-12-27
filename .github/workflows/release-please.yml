@@ -1,10 +1,9 @@
 name: Release Please
 
 on:
+  # Trigger manually until RELEASE_PLEASE_TOKEN is rotated.
+  # Re-enable automatic `push: branches: [main]` once a valid token is configured.
   workflow_dispatch:
-  push:
-    branches:
-      - main
 
 env:
   # Opt JavaScript actions into GitHub's Node 24 runtime before it becomes the default.
