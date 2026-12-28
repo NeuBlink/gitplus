@@ -1,6 +1,7 @@
 # GitPlus - Git Workflows for Coding Agents
 
 [![CI](https://github.com/NeuBlink/gitplus/actions/workflows/ci.yml/badge.svg)](https://github.com/NeuBlink/gitplus/actions/workflows/ci.yml)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/neublink/gitplus)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen)](https://nodejs.org/)
 
@@ -403,4 +404,4 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ---
 
-Maintained by [NeuBlink Solutions](https://neublink.com) — safer git workflows for coding agents.
+Maintained by **NeuBlink Engineering** (`hello@neublink.com`) — try our live AI agent guardrails & Streamable HTTP MCP workbench at [neublink.com/demo](https://neublink.com/demo), see fixed-scope MCP & agent hardening sprints at [neublink.com/pricing](https://neublink.com/pricing), or book a 20-minute architecture triage at [cal.com/neublink/triage](https://cal.com/neublink/triage).
