@@ -3,7 +3,7 @@
   "name": "com.neublink/gitplus",
   "title": "GitPlus MCP",
   "description": "Scoped 3-tool TypeScript stdio MCP server for Git with allowlisted spawn() and worktree isolation.",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "websiteUrl": "https://github.com/NeuBlink/gitplus",
   "repository": {
     "url": "https://github.com/NeuBlink/gitplus",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "@neublink/gitplus",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "runtimeHint": "npx",
       "packageArguments": [
         {

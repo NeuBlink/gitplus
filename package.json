@@ -1,7 +1,7 @@
 {
   "name": "@neublink/gitplus",
   "mcpName": "com.neublink/gitplus",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Git workflow automation for coding agents and MCP clients",
   "main": "dist/index.js",
   "bin": {
